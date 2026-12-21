@@ -1,12 +1,14 @@
 
-const CACHE = 'foroshyar-v3';
+const CACHE = 'foroshyar-v4';
 
 const ASSETS = [
   './',
   './index.html',
   './manifest.webmanifest',
   './icons/icon-192.png',
-  './icons/icon-512.png'
+  './icons/icon-512.png',
+  './dashboard.jpg',
+  './about.jpg'
 ];
 
 self.addEventListener('install', event => {
