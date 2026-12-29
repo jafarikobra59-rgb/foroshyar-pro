@@ -1,5 +1,5 @@
 
-const CACHE = 'foroshyar-v8';
+const CACHE = 'foroshyar-v9';
 
 const ASSETS = [
   './',
